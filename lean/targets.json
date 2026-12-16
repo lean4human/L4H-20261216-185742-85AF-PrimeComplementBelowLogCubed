@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-185742-85AF-PrimeComplementBelowLogCubed",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "31dc77b03d8cbdd35a05996e48cf45e88cde3e793faa91d96b3fc424733d4367",
+      "source": {
+        "revision": "2da357ec3bb3549c087ea71e3be8db46f40cfe03",
+        "path": "README.md",
+        "sha256": "78f8cb4c11f3a42e2916afe7d4f389c8295edb52ba244b7073c9d9d16ad17470",
+        "authors": [
+          "G. G. Lorentz"
+        ],
+        "locator": "Section 4, printed pages 132 and 133, Lorentz’s improvement question and Erdős’s answer.",
+        "prior_credit": "G. G. Lorentz asked about improving his bound. Paul Erdős established a square of the logarithm upper bound in 1954 and gave a probabilistic argument for it in the 1956 source."
+      },
+      "reading": {
+        "en": {
+          "statement": "Can Lorentz’s bound be improved in asymptotic order? Specifically, does there exist an additive complement $A$ to the primes such that $B_A(N)=o((\\log N)^3)$?",
+          "title": "Lorentz’s question on improving the logarithm-cubed prime complement bound",
+          "value": "The statement makes a strictly smaller asymptotic order precise and records the implication of Erdős’s construction."
+        },
+        "zh": {
+          "statement": "能否在渐近阶上改进洛伦茨的界？具体而言，是否存在素数的加法补集 $A$，使得 $B_A(N)=o((\\log N)^3)$？",
+          "title": "洛伦茨关于改进素数加法补集对数立方界的问题",
+          "value": "命题明确了渐近阶上的严格改进，并记录了埃尔德什构造所能推出的结论。"
+        }
+      }
+    }
+  }
 }
